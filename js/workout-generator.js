@@ -390,7 +390,7 @@
         var bodyRows = lifts.map(function (lift) {
             var startLoad = roundToNearest5(lift.max * 0.7);
             var row = weeks.map(function (week, weekIndex) {
-                var load = startLoad + (weekIndex * lift.weeklyAdd);
+                var load = roundToNearest5(lift.max * week.pct);
                 return '<td>' + week.sets + 'x' + week.reps + ' @ ' + Math.round((load / lift.max) * 100) + '% (~' + load + ' lbs)</td>';
             }).join('');
             return '<tr><th scope="row">' + lift.label + '</th>' + row + '</tr>';
@@ -398,7 +398,7 @@
 
         progressionTarget.innerHTML = '<article class="program-card"><h3>Main Lift Progression (Weeks 1-6)</h3>'
             + '<div class="table-wrap"><table><thead><tr><th>Lift</th>' + headCells + '</tr></thead><tbody>' + bodyRows + '</tbody></table></div>'
-            + '<p class="field-note">Linear loading model: start at ~70% estimated 1RM, then add 5 lb/week on bench + squat and 10 lb/week on deadlift.</p>'
+            + '<p class="field-note">Working weights follow the weekly percentages, rounded to the nearest 5 lb.</p>'
             + '<p class="field-note">Optional warm-up: 5-8 minutes of light movement + 2-4 progressive warm-up sets before your first main lift.</p>'
             + '</article>';
     }
@@ -574,5 +574,11 @@
     updateEstimate('bench');
     updateEstimate('squat');
     updateEstimate('deadlift');
+    form.addEventListener('planner-open', function () {
+        updateLiveSummary();
+        errorTarget.textContent = '';
+        showStep(3, true);
+    });
     showStep(1,true);
 })();
+
