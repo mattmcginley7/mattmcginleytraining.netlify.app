@@ -10,7 +10,7 @@ html:root,body{background:var(--ink);margin:0}
 nav.site-nav.mast{display:flex;align-items:center;position:relative;inset:auto;margin:0;max-width:none;width:100%;height:85px;padding:0 var(--edge);background:var(--ink)!important;border:0;border-bottom:1px solid #ffffff20;gap:3vw;box-shadow:none;z-index:100;backdrop-filter:none}
 .mast a,.mast summary,.end a{display:flex;align-items:center;gap:10px;font:600 15px/1.25 Arial,sans-serif;letter-spacing:0;text-transform:none;padding:0;margin:0;box-shadow:none;background:none;cursor:pointer}
 a.identity{font:var(--display);font-size:21px;text-transform:uppercase;letter-spacing:-.03em;white-space:nowrap;margin-right:auto;display:flex;gap:12px}
-.identity svg{width:59px;color:var(--fire)}
+.identity img{width:54px;height:auto;display:block;flex:none}
 .identity small{display:block;font:700 9px/1 Arial,sans-serif;letter-spacing:.216em;margin-top:6px}
 #site-menu{display:flex;align-items:center;gap:3vw}
 #site-menu details{position:relative}
@@ -92,7 +92,7 @@ a.identity{font:var(--display);font-size:21px;text-transform:uppercase;letter-sp
  :root{--edge:6vw}
  nav.site-nav.mast{gap:8px;height:66px}
  a.identity{font-size:17px;gap:7px}
- .identity svg{width:41px}
+ .identity img{width:42px}
  .identity small{font-size:7px;margin-top:5px;letter-spacing:.245em}
  .mast a.start{padding:0 12px;font-size:13px;min-height:38px}
  .start svg{display:none}
@@ -121,7 +121,7 @@ a.identity{font:var(--display);font-size:21px;text-transform:uppercase;letter-sp
  .actions .act{font-size:15px;gap:10px;padding-inline:13px}
  .actions .rate{font-size:12px}
  .mast a.start{padding:0 8px;font-size:12px}
- .identity svg{width:33px}
+ .identity img{width:35px}
 }
 .core a.act{color:var(--ink)}
 .core .jump{color:white}
@@ -145,3 +145,4 @@ body:not(.core) .toolhead h1{color:var(--paper);background:none;-webkit-text-fil
  .core .split h1{font-size:clamp(56px,14vw,74px)}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
