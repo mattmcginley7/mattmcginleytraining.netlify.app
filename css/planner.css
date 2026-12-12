@@ -112,3 +112,12 @@ progress::-webkit-progress-value{background:#ff642a}
  .edition main{padding:0}
  #planner .tile,#planner .dark{break-inside:avoid;padding:16px;print-color-adjust:exact}
 }
+#setup .phase{margin-bottom:24px}
+#setup legend{margin-top:0}
+@media(max-width:800px){
+ .road .course{aspect-ratio:1.9}
+ #planner .dashhead .controls{gap:6px}
+ #planner .dashhead .controls button{padding-inline:9px;font-size:14px}
+ #planner .dashhead #print{padding-inline:2px}
+ #planner .back{margin-bottom:20px}
+}

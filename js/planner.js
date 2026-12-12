@@ -99,7 +99,7 @@
   by('reset').onclick=()=>{
     if(!confirm('Remove this plan and all its check-ins from this browser?'))return;
     try{localStorage.removeItem(key);} catch {if(saved){by('message').textContent='Unable to clear local storage.';return;}}
-    location.replace(location.pathname+'?new=1');
+    history.replaceState(null,'',location.pathname);location.reload();
   };
   function date(week){
     const d=new Date(data.start);d.setDate(d.getDate()+week*7);
