@@ -292,7 +292,7 @@
         target.textContent = 'Estimated 1RM: —';
     }
 
-    function showStep(stepNumber) {
+    function showStep(stepNumber, initial) {
         currentStep = stepNumber;
         formSteps.forEach(function (step) {
             var stepIndex = parseInt(step.getAttribute('data-step'), 10);
@@ -308,7 +308,7 @@
         submitButton.hidden = currentStep !== totalSteps;
 
         var firstInput = form.querySelector('.form-step[data-step="' + currentStep + '"] input, .form-step[data-step="' + currentStep + '"] select');
-        if (firstInput) {
+        if (firstInput && !initial) {
             firstInput.focus();
         }
     }
@@ -354,8 +354,8 @@
             : '<li>No forced substitutions selected. Train the base templates as written.</li>';
 
         heroTarget.innerHTML = '<article class="program-hero-card">'
-            + '<p class="program-hero-card__eyebrow">Coach deliverable · Generated ' + generatedOn + '</p>'
-            + '<h3>' + data.goal + ' blueprint</h3>'
+            + '<p class="program-hero-card__eyebrow">Created ' + generatedOn + '</p>'
+            + '<h3>' + data.goal + '</h3>'
             + '<p class="program-hero-card__intro">' + profile.blurb + '</p>'
             + '<div class="program-hero-card__chips">'
             + '<span>' + data.experience + ' lifter</span>'
@@ -364,7 +364,7 @@
             + '<span>Split: ' + split.join(' · ') + '</span>'
             + '</div>'
             + '<div class="program-hero-card__standards">'
-            + '<h4>Execution standards</h4>'
+            + '<h4>How to train</h4>'
             + '<ul>'
             + '<li>Leave 1-2 reps in reserve on most accessory sets and push close to technical failure only on final sets.</li>'
             + '<li>Add load only when all prescribed reps are completed with clean tempo and stable form.</li>'
@@ -372,7 +372,7 @@
             + '</ul>'
             + '</div>'
             + '<div class="program-hero-card__notes">'
-            + '<h4>Customization notes</h4>'
+            + '<h4>Exercise changes</h4>'
             + '<ul>' + noteItems + '</ul>'
             + '</div>'
             + '</article>';
@@ -574,5 +574,5 @@
     updateEstimate('bench');
     updateEstimate('squat');
     updateEstimate('deadlift');
-    showStep(1);
+    showStep(1,true);
 })();
