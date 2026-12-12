@@ -567,7 +567,7 @@
         renderProgramHero(payload, profile, split, substitutions);
 
         resultsSection.hidden = false;
-        resultsSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        resultsSection.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start' });
     });
 
     updateLiveSummary();
