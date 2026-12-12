@@ -33,7 +33,7 @@
 #library input{padding-left:48px;margin:0;min-height:54px;border-color:var(--line)}
 #library>:is(.topics,#count,.library){grid-column:1/-1}
 .topics,.unit-toggle,.day-tabs,.nutrition-actions,.form-nav-buttons{display:flex;gap:8px;flex-wrap:wrap}
-.edition main :is(.topics button,.unit-toggle button,.day-tabs button,#prevStepButton,#share,#save){background:none;border:1px solid #bdbdb6;font-size:15px;min-height:44px;padding:10px 18px}
+.edition main :is(.topics button,.unit-toggle button,.day-tabs button,[id=prevStepButton],[id=share],[id=save]){background:none;border:1px solid #bdbdb6;font-size:15px;min-height:44px;padding:10px 18px}
 .edition main .topics button{border-radius:30px}
 .edition main :is(.topics button[aria-pressed=true],.unit-toggle .is-active,.day-tabs .is-active){background:var(--ink);color:white;border-color:var(--ink)}
 .edition main :is(.topics button,.unit-toggle button,.day-tabs button,#prevStepButton,#share,#save):hover{background:#30302f;color:white}
@@ -69,7 +69,7 @@
 .edition #supplementsWarning,.edition .nutrition-footer{font-size:14px;margin-top:30px;color:var(--muted)}
 .workout-generator-layout,.bench,.nutrition-layout{display:grid;grid-template-columns:1.15fr 1fr;align-items:start;gap:24px}
 .bench{grid-template-columns:.85fr 1.15fr}
-.edition :is(form,.output,.workout-preview,.nutrition-card,.workout-results>div>article,.workout-cta-card){padding:var(--pad);border-radius:12px;background:white;border:1px solid var(--line)}
+.edition :where(form,.output,.workout-preview,.nutrition-card,.workout-results>div>article,.workout-cta-card){padding:var(--pad);border-radius:12px;background:white;border:1px solid var(--line)}
 .edition :is(.output,.workout-preview,.results-card,.workout-cta-card){background:#181818;color:var(--paper);border-color:#181818}
 .edition :is(.output,.workout-preview,.results-card,.workout-cta-card) p{color:#cecec9}
 .edition .output h2{margin-top:16px}
@@ -101,7 +101,7 @@
 .inline-inputs label{margin-bottom:0!important}
 .workout-results{margin-top:45px;scroll-margin-top:18px}
 .workout-results>div>article,.workout-cta-card,.nutrition-wide-card{margin-top:22px}
-.program-hero-card__chips,.program-hero-card__standards{display:flex;flex-wrap:wrap;gap:10px}
+.program-hero-card__chips{display:flex;flex-wrap:wrap;gap:10px}
 .program-hero-card__chips span{background:var(--paper);padding:6px 12px;border-radius:4px}
 .edition .program-card h3 span{display:block;font-size:16px;font-weight:400;letter-spacing:0;margin-top:8px}
 .day-tabs,.table-wrap,.method-grid{margin-top:22px}
@@ -164,4 +164,20 @@
  .edition .field label{font-size:14px}
  .edition .macro-row__top{font-size:15px}
  .edition .program-summary-grid{gap:0}
+}
+.edition main .program-hero-card__eyebrow{font-size:12px;color:#a3330c;margin-top:0}
+.edition .program-hero-card h4{margin-bottom:6px}
+.edition .program-hero-card ul{margin-top:6px;padding-left:20px}
+.edition .nutrition-actions+small{display:block;margin-top:12px}
+.edition .output .kicker{color:var(--paper)}
+.edition .output .scroll{margin-inline:-4px}
+.edition .output,.edition .results-card{scroll-margin-top:16px}
+.edition main #status{font-weight:bold}
+.edition .reader .subheading{font:600 16px/1.5 Arial,sans-serif;color:#55554f}
+.edition .reader img{max-height:360px}
+@media(max-width:780px){
+ .edition .topics{flex-wrap:wrap;gap:6px;margin:0;padding:0}
+ .edition main .topics button{padding:9px 12px}
+ .edition .feature .poster{aspect-ratio:2.25}
+ .edition main .feature h2{font-size:24px}
 }

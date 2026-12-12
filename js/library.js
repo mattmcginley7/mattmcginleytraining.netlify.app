@@ -6,7 +6,7 @@
   const stories = [...library.querySelectorAll('[data-topic]')];
   const articles = [...document.querySelectorAll('.reader article')];
   const normalize = s => s.toLowerCase().replace(/[’']/g,'');
-  const index = stories.map(link => normalize(link.dataset.topic+' '+link.querySelector('h2').textContent+' '+document.getElementById(link.hash.slice(1)).innerText.split('Read next')[0]));
+  const index = stories.map(link => normalize(link.dataset.topic+' '+link.querySelector('h2').textContent+' '+[...document.getElementById(link.hash.slice(1)).querySelectorAll('p,h3,li')].map(el=>el.textContent).join(' ')));
   let topic = 'All', position=0;
   function filter(){
     const query = normalize(search.value.trim()).split(/\s+/);
