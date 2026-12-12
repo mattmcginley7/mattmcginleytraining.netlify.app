@@ -1,0 +1,167 @@
+.edition{--line:#cecdc5;--muted:#55554f;--nutrition-green:#23613c;--nutrition-gold:#a02e0a;--nutrition-muted:var(--muted);--pad:clamp(22px,3vw,42px)}
+.edition [hidden]{display:none!important}
+.edition main{background:var(--paper);color:var(--ink);padding:clamp(38px,5vw,84px) max(var(--edge),(100% - 1140px)/2) 84px;min-height:70vh}
+.edition main *{min-width:0}
+.edition main p{font-size:17px;line-height:1.55;color:var(--muted);margin:10px 0 18px;max-width:60ch}
+.edition main h1{font-size:clamp(50px,6vw,88px);margin:16px 0 0}
+.edition h1 span{color:var(--fire)}
+.edition main h2,.edition legend,.edition main h3{font:700 clamp(25px,2.4vw,36px)/1.12 Arial,sans-serif;letter-spacing:-.045em;text-transform:none;margin:0;text-wrap:balance}
+.edition main h3{font-size:22px}
+.lead{margin-bottom:36px}
+.edition .lead p{margin-top:16px}
+.edition .back{display:inline-flex;align-items:center;font-size:15px;font-weight:bold;border-bottom:2px solid var(--fire);padding:4px 0}
+.edition .back:hover{border-color:currentColor}
+.edition main :is(button,.cta-button,.nutrition-button){display:inline-flex;justify-content:center;align-items:center;min-height:49px;padding:12px 22px;font:700 16px/1.25 Arial,sans-serif;color:var(--ink);background:var(--fire);cursor:pointer;border:0;border-radius:6px;transition:background .18s}
+.edition main button:hover,.edition main .cta-button:hover{background:#ff8656}
+.edition main label{display:block;font-size:15px;font-weight:bold}
+.edition main :is(input,select){display:block;width:100%;margin-top:7px;min-height:51px;padding:11px 12px;border:1px solid #a5a59e;border-radius:6px;background:#fff;color:var(--ink);font:16px/1.35 Arial,sans-serif;text-overflow:ellipsis}
+.edition main :focus-visible{outline:3px solid #2867bc;outline-offset:3px}
+.tools-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.tool,.feature{display:grid;overflow:hidden;border-radius:12px;background:white}
+.tool{grid-template-columns:1fr auto;align-items:center;border:1px solid var(--line)}
+.poster{display:block;width:100%;height:100%}
+.tool .poster{grid-column:1/-1;aspect-ratio:2.05;height:auto}
+.tool div{padding:26px 10px 26px 28px}
+.tool>svg:last-child,.story svg{width:29px;height:29px;margin-right:26px;transition:transform .2s}
+.tool:hover>svg:last-child,.story:hover svg,.feature:hover b svg{transform:translateX(6px)}
+.edition .tool p{margin:8px 0 0;font-size:16px;max-width:38ch}
+.edition .tool h2{font-size:clamp(24px,2.2vw,34px)}
+#library{display:grid;grid-template-columns:1fr minmax(260px,34%);align-items:end;gap:23px}
+#library .lead{margin:0}
+#library .find{position:relative}
+.find svg{position:absolute;left:16px;top:16px;width:22px}
+#library input{padding-left:48px;margin:0;min-height:54px;border-color:var(--line)}
+#library>:is(.topics,#count,.library){grid-column:1/-1}
+.topics,.unit-toggle,.day-tabs,.nutrition-actions,.form-nav-buttons{display:flex;gap:8px;flex-wrap:wrap}
+.edition main :is(.topics button,.unit-toggle button,.day-tabs button,#prevStepButton,#share,#save){background:none;border:1px solid #bdbdb6;font-size:15px;min-height:44px;padding:10px 18px}
+.edition main .topics button{border-radius:30px}
+.edition main :is(.topics button[aria-pressed=true],.unit-toggle .is-active,.day-tabs .is-active){background:var(--ink);color:white;border-color:var(--ink)}
+.edition main :is(.topics button,.unit-toggle button,.day-tabs button,#prevStepButton,#share,#save):hover{background:#30302f;color:white}
+#library #count{margin:0;font-size:14px;font-weight:bold}
+.library{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:46px}
+.feature{grid-column:1/-1;grid-template-columns:46% 1fr;background:var(--ink);color:white!important;margin-bottom:22px}
+.feature>div{align-self:center;padding:var(--pad)}
+.feature .poster{min-height:310px}
+.edition .feature h2{font-size:clamp(28px,3.1vw,48px);margin:20px 0 30px}
+.feature b{display:flex;gap:15px;color:var(--fire)}
+.feature b svg{transition:transform .2s}
+.story{display:grid;grid-template-columns:1fr auto;gap:22px;align-items:center;padding:28px 0;border-top:1px solid #bfbfb6}
+.story svg{margin-right:6px;width:22px}
+.edition .story h2{font-size:clamp(21px,1.8vw,28px);line-height:1.2}
+.meta,.step-label,.program-hero-card__eyebrow{font:700 12px/1.5 Arial,sans-serif;text-transform:uppercase;letter-spacing:.1em;color:#a3330c;margin-bottom:10px}
+.meta span{color:var(--muted);margin-left:6px}
+.reader{max-width:740px;margin:auto}
+.reader article:focus,#library:focus{outline:none!important}
+.reader .meta{margin-top:40px}
+.edition .reader h2{font-size:clamp(34px,4.4vw,64px);margin-bottom:26px;line-height:1.06}
+.reader img{display:block;max-width:100%;max-height:470px;margin:24px auto;border-radius:10px}
+.edition .reader :is(p,ul,ol){font:clamp(19px,1.55vw,22px)/1.68 Georgia,serif;color:#292924;max-width:none;margin:1.12em 0;overflow-wrap:anywhere}
+.edition .reader :is(ul,ol){padding-left:1.3em}
+.edition .reader h3{margin-top:1.7em;font-size:clamp(24px,2.2vw,32px)}
+.reader p a{text-decoration:underline;text-underline-offset:4px}
+.reader .next{display:block;margin-top:54px;border-top:2px solid;padding:30px 0;font:bold 26px/1.2 Arial,sans-serif;letter-spacing:-.035em}
+.next span{margin-bottom:16px}
+.reader .lean-bulk-tool,.article-note{padding:var(--pad);background:white;border-radius:12px}
+.reader .lean-bulk-tool h3{margin-top:0}
+.lean-bulk-tool input{margin-bottom:18px}
+.picks section{display:grid;grid-template-columns:32% 1fr;align-items:center;gap:5vw;padding:36px 0;border-top:1px solid var(--line)}
+.picks img{width:100%;height:240px;object-fit:contain;border-radius:12px;background:white;padding:12px}
+.edition #supplementsWarning,.edition .nutrition-footer{font-size:14px;margin-top:30px;color:var(--muted)}
+.workout-generator-layout,.bench,.nutrition-layout{display:grid;grid-template-columns:1.15fr 1fr;align-items:start;gap:24px}
+.bench{grid-template-columns:.85fr 1.15fr}
+.edition :is(form,.output,.workout-preview,.nutrition-card,.workout-results>div>article,.workout-cta-card){padding:var(--pad);border-radius:12px;background:white;border:1px solid var(--line)}
+.edition :is(.output,.workout-preview,.results-card,.workout-cta-card){background:#181818;color:var(--paper);border-color:#181818}
+.edition :is(.output,.workout-preview,.results-card,.workout-cta-card) p{color:#cecec9}
+.edition .output h2{margin-top:16px}
+.edition .measure,#kcal{display:block;color:var(--fire);font:var(--display);font-size:clamp(42px,5vw,72px);margin:14px 0}
+.edition form label{margin:0 0 19px}
+.edition form>button,.workout-submit,#nextStepButton{flex:1;width:100%}
+.scroll,.table-wrap{overflow:auto}
+.edition table{border-collapse:collapse;width:100%;text-align:left;font-size:16px;font-variant-numeric:tabular-nums}
+.edition :is(th,td){padding:13px 8px;border-bottom:1px solid #8886}
+.edition th{font-size:13px}
+.edition .output :is(th,td){white-space:nowrap;padding-inline:5px}
+.output th{color:#ff9267}
+.edition fieldset{border:0;padding:0;margin:0}
+.edition .step-label{color:#a3330c;font-size:13px;margin:0 0 10px}
+.step-progress-bar,.macro-bar{background:#dadad3;border-radius:4px;overflow:hidden}
+.step-progress-bar{margin-bottom:32px}
+.step-progress-bar span,.macro-bar span{display:block;background:var(--fire);height:7px;transition:width .2s}
+.edition legend{padding:0}
+.edition .form-error{color:#a3330c;font-weight:bold}
+.edition .form-error:empty,.workout-form__header>h2,.workout-form__lead{display:none}
+.live-summary-card strong,.kpi-tile span,.program-hero-card__eyebrow,.unit-toggle__label{display:block;font:700 12px/1.5 Arial,sans-serif;text-transform:uppercase;letter-spacing:.1em;margin-bottom:5px}
+.live-summary-card strong{color:#ff956e}
+.live-summary-card p{padding-top:20px;border-top:1px solid #fff3}
+.edition .workout-preview h2{margin-bottom:24px}
+.edition .workout-submit{margin-top:10px}
+.strength-card{border-top:1px solid var(--line);padding-top:22px}
+.edition .strength-card h3{margin-bottom:16px}
+.inline-inputs,.input-grid--two,.kpi-grid,.program-summary-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.inline-inputs label{margin-bottom:0!important}
+.workout-results{margin-top:45px;scroll-margin-top:18px}
+.workout-results>div>article,.workout-cta-card,.nutrition-wide-card{margin-top:22px}
+.program-hero-card__chips,.program-hero-card__standards{display:flex;flex-wrap:wrap;gap:10px}
+.program-hero-card__chips span{background:var(--paper);padding:6px 12px;border-radius:4px}
+.edition .program-card h3 span{display:block;font-size:16px;font-weight:400;letter-spacing:0;margin-top:8px}
+.day-tabs,.table-wrap,.method-grid{margin-top:22px}
+.day-card ul{list-style:none;padding:0}
+.day-card li,.day-card__meta,.macro-row__top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.day-card li{border-top:1px solid var(--line);padding:16px 0}
+.day-card .label{font-size:13px;color:var(--muted)}
+.day-card strong{flex:1}
+.edition .field:nth-child(4),.edition .field:nth-child(5){grid-column:1/-1}
+.nutrition-actions{margin-top:26px}
+.edition #status{font-size:14px;margin-bottom:0}
+.result-hero{margin:24px 0}
+.kpi-grid{border-block:1px solid #fff4;padding:18px 0;margin-bottom:22px}
+.kpi-tile span{color:#bdbdb9}
+.kpi-tile strong{font-size:22px}
+.macro-bar{margin:8px 0 18px;background:#444}
+#barF{background:#a9c5fa}
+#barC{background:#d2df81}
+.insight-list{color:#d4d4d2;padding-left:19px}
+.method-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.method-step span{font:var(--display);font-size:36px;color:#bf4213;display:block;margin-bottom:16px}
+.nutrition-faq summary{cursor:pointer;font-weight:bold;padding:18px 0}
+.nutrition-faq details{border-bottom:1px solid var(--line)}
+@media(max-width:900px){
+ .edition .feature h2{font-size:27px}
+ .edition .tool div{padding:20px}
+ .tools-grid{gap:16px}
+}
+@media(max-width:780px){
+ .edition main{padding:32px 5vw 55px}
+ .edition main h1{font-size:clamp(40px,10.6vw,65px);line-height:1.08}
+ .edition .lead{margin-bottom:24px}
+ .edition .lead p,.edition main p{font-size:16px}
+ .edition #library,.tools-grid,.library,.feature,.workout-generator-layout,.bench,.nutrition-layout,.method-grid,.program-summary-grid{grid-template-columns:100%}
+ .edition #library{gap:16px}
+ #library h1,.lead .kicker+h1{font-size:clamp(54px,14vw,70px);margin:12px 0 5px}
+ .edition .topics{flex-wrap:nowrap;overflow:auto;margin-inline:-5vw;padding:4px 5vw;scrollbar-width:none}
+ .edition main .topics button{flex:none;font-size:14px;padding:9px 15px}
+ .feature .poster{height:auto;aspect-ratio:2;min-height:0}
+ .edition .feature h2{font-size:26px;margin:14px 0 18px}
+ .story{padding:21px 0;gap:15px}
+ .story .meta{font-size:11px;margin-bottom:7px}
+ .tool .poster{aspect-ratio:2.35}
+ .tool>svg:last-child{margin-right:18px}
+ .edition .tool div{padding:20px 8px 20px 19px}
+ .edition .tool p{font-size:15px}
+ .edition .tool h2{font-size:23px}
+ .edition .reader :is(p,ul,ol){font-size:19px}
+ .picks section{grid-template-columns:100%;padding:25px 0}
+ .picks img{height:180px}
+ .edition .output table{font-size:14px}
+ .edition .output :is(th,td){padding-inline:3px}
+ .output{scroll-margin-top:16px}
+ .day-card li{display:grid;gap:2px}
+ .day-card__meta{gap:2px}
+ .edition main .day-tabs button{padding-inline:12px;font-size:14px}
+ .nutrition-actions>*{flex:1}
+ .nutrition-actions #calc{flex-basis:100%}
+ .input-grid--two{gap:14px}
+ .edition .field label{font-size:14px}
+ .edition .macro-row__top{font-size:15px}
+ .edition .program-summary-grid{gap:0}
+}

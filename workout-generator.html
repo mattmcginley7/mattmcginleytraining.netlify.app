@@ -1,34 +1,23 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Build a serious 6-week lifting plan with coaching-level structure, progression, and substitutions.">
-    <title>Workout Generator | Matt McGinley Personal Training</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
-
-    <link rel="stylesheet" href="css/refinement.css">
-<meta name="theme-color" content="#101010"><link rel="stylesheet" href="css/training.css"></head>
-<body>
-    <a class="jump" href="#main-content">Skip to content</a>
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Workout generator | Matt McGinley Training</title>
+<meta name="description" content="Build a six-week program for your schedule, equipment, and goals.">
+<meta name="theme-color" content="#101010">
+<link rel="stylesheet" href="css/training.css">
+<link rel="stylesheet" href="css/edition.css">
+</head><body class="core edition">
+<a class="jump" href="#main-content">Skip to content</a>
 <nav class="site-nav mast" aria-label="Main">
 <a class="identity" href="index.html"><svg aria-hidden="true" viewBox="0 0 68 32"><path fill="currentColor" d="M0 31 10 1h9l2 14L32 1h9l1 14L54 1h9l4 30h-9l-2-17-13 17h-7l-2-17-13 17h-6l-2-15-5 15Z"/></svg><span>Matt McGinley<small>Personal Training</small></span></a>
 <div id="site-menu">
 <a href="services.html">Coaching</a><a href="about.html">About Matt</a><a href="articles.html">Articles</a>
-<details><summary>Free tools</summary><div>
-<a href="workout-generator.html" aria-current="page">Workout generator</a>
-<a href="nutrition-calculator.html">Nutrition calculator</a>
-<a href="calculators.html">Strength calculators</a>
-<a href="resources.html">Resources</a></div></details></div>
+<a href="tools.html" aria-current="page">Free tools</a></div>
 <a class="start" href="begin.html">Work with me <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a>
-<button class="site-nav__toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-menu"><i></i><i></i></button></nav><main id="main-content">
-
-    <header class="toolhead"><h1 id="title">Workout generator</h1><p>Build a free 6-week program around your goals, schedule, and equipment.</p></header>
-
-    <section class="workout-generator-page">
+<button class="site-nav__toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-menu"><i></i><i></i></button></nav>
+<main id="main-content">
+<header class="lead"><a class="back" href="tools.html">← All tools</a><h1>Workout generator<span>.</span></h1><p>Six weeks of workouts, built around your goals.</p></header><section class="workout-generator-page">
         <div class="workout-generator-layout">
             <form id="workoutGeneratorForm" class="workout-form" novalidate>
                 <div class="workout-form__header">
@@ -43,8 +32,8 @@
                 </div>
 
                 <fieldset class="workout-fieldset form-step" data-step="1">
-                    <legend>1) Training goal</legend>
-                    <p class="field-help">Your main outcome sets your split, loading style, and accessory volume.</p>
+                    <legend>What’s your goal?</legend>
+                    <p class="field-help">Choose the result that matters most to you.</p>
                     <label>Main goal
                         <select name="goal" required>
                             <option value="">Choose one</option>
@@ -57,7 +46,7 @@
                 </fieldset>
 
                 <fieldset class="workout-fieldset two-col form-step" data-step="2" hidden>
-                    <legend>2) Experience + frequency</legend>
+                    <legend>How often do you lift?</legend>
                     <p class="field-help two-col-full">Experience and schedule determine exercise complexity and weekly stress.</p>
                     <label>Training experience
                         <select name="experience" required>
@@ -79,7 +68,7 @@
                 </fieldset>
 
                 <fieldset class="workout-fieldset two-col form-step" data-step="3" hidden>
-                    <legend>3) Session setup</legend>
+                    <legend>Where will you train?</legend>
                     <p class="field-help two-col-full">This controls session density and equipment-specific exercise selection.</p>
                     <label>Workout length
                         <select name="workoutLength" required>
@@ -101,7 +90,7 @@
                 </fieldset>
 
                 <fieldset class="workout-fieldset two-col form-step" data-step="4" hidden>
-                    <legend>4) Priorities + limitations</legend>
+                    <legend>What should we focus on?</legend>
                     <p class="field-help two-col-full">Tell us what to emphasize and what to avoid so the plan stays productive and sustainable.</p>
                     <label>Priority area
                         <select name="priority" required>
@@ -136,8 +125,8 @@
                 </fieldset>
 
                 <fieldset class="workout-fieldset form-step" data-step="5" hidden>
-                    <legend>5) Strength inputs (lbs)</legend>
-                    <p class="field-note">Enter your true 1RM. If unknown, enter a recent set and get a live estimate.</p>
+                    <legend>How much do you lift?</legend>
+                    <p class="field-note">For each lift, enter your one-rep max in pounds or the weight and reps from a recent set.</p>
                     <div class="strength-grid">
                         <div class="strength-card" data-lift="bench">
                             <h3>Bench press</h3>
@@ -176,30 +165,25 @@
                         <button type="button" id="nextStepButton" class="secondary-button">Continue</button>
                     </div>
                     <button type="submit" class="cta-button workout-submit" id="submitPlanButton" hidden>Generate my 6-week program</button>
-                    <p class="workout-submit-note">You’ll receive a coaching overview, progression model, day-by-day sessions, and substitutions.</p>
+                    
                 </div>
             </form>
 
             <aside class="workout-preview" aria-label="Plan personalization summary">
-                <h2>Live plan summary</h2>
-                <p>This updates as you answer each step so you can see exactly what the program will target.</p>
+                <h2>Your plan</h2>
+                
                 <div id="liveSummaryCard" class="live-summary-card">
                     <p><strong>Program type:</strong> Select your goal and schedule.</p>
                     <p><strong>Session setup:</strong> Add workout length and equipment.</p>
                     <p><strong>Focus:</strong> Set your priority area and constraints.</p>
                 </div>
-                <section class="qualifier-card">
-                    <h3>Who this is for</h3>
-                    <p>Lifters who want structured progression, clear training sessions, and a practical plan they can follow consistently.</p>
-                    <h3>Who this is not for</h3>
-                    <p>People looking for random circuit workouts, entertainment-style training, or rehab programming.</p>
-                </section>
+                
             </aside>
         </div>
     </section>
 
     <section id="workoutResults" class="workout-results" hidden>
-        <h2>Your Personalized 6-Week Program</h2>
+        <h2>Your six-week program</h2>
         <div id="programHero"></div>
         <div id="programSummary"></div>
         <div id="progressionTableWrap"></div>
@@ -207,12 +191,14 @@
         <div id="substitutionNotes"></div>
         <div class="workout-cta-card">
             <h3>Want this plan coached week to week?</h3>
-            <p>You now have a strong starting blueprint. Coaching adds direct feedback, weekly adjustments, accountability, and decision-making support so your training keeps moving forward.</p>
+            <p>Send me your plan and we’ll talk through your next training week.</p>
             <a class="cta-button" href="begin.html">Apply for coaching</a>
         </div>
     </section>
 
-    </main><footer class="end"><a class="identity" href="index.html"><svg aria-hidden="true" viewBox="0 0 68 32"><path fill="currentColor" d="M0 31 10 1h9l2 14L32 1h9l1 14L54 1h9l4 30h-9l-2-17-13 17h-7l-2-17-13 17h-6l-2-15-5 15Z"/></svg><span>Matt McGinley<small>Personal Training</small></span></a><div><a href="mailto:matthewmcginley@live.com">matthewmcginley@live.com</a><a href="https://www.instagram.com/mattmcginley7">Instagram ↗</a></div><div><a href="services.html">Online coaching</a><a href="articles.html">Training articles</a><a href="resources.html">Resources</a></div></footer><script src="js/main.js"></script>
-    <script src="js/workout-generator.js"></script>
-</body>
-</html>
+    
+</main>
+<footer class="end"><a class="identity" href="index.html"><svg aria-hidden="true" viewBox="0 0 68 32"><path fill="currentColor" d="M0 31 10 1h9l2 14L32 1h9l1 14L54 1h9l4 30h-9l-2-17-13 17h-7l-2-17-13 17h-6l-2-15-5 15Z"/></svg><span>Matt McGinley<small>Personal Training</small></span></a><div><a href="mailto:matthewmcginley@live.com">matthewmcginley@live.com</a><a href="https://www.instagram.com/mattmcginley7">Instagram ↗</a></div><div><a href="services.html">Online coaching</a><a href="articles.html">Training articles</a><a href="tools.html">Free tools</a></div></footer>
+<script src="js/main.js"></script>
+<script src="js/workout-generator.js"></script>
+</body></html>
